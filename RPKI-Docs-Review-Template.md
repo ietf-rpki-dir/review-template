@@ -2,11 +2,11 @@
 
 Hi,
 
-I have been selected as the RPKI Doctor (rpkidoctors) reviewer for this Internet-Draft. 
+I have been selected as the reviewer from RPKI Doctors (rpkidoctors) for this Internet-Draft. 
 
 RPKI Doctors review RPKI-related Internet Drafts to ensure consistency and leverage best design practices and operational guidance.
 
-While these comments are primarily for the Operations and Management Area Directors (Ops ADs), the authors should consider them alongside other feedback received.
+These comments are for the benefit of the authors and the working group, authors should consider this feedback alongside other feedback received from other IETF participants.
 
 
 **Document**: [Internet-Draft Name and Revision]
@@ -17,12 +17,13 @@ While these comments are primarily for the Operations and Management Area Direct
 
 **Intended Status**: [Proposed Status, e.g., Standards Track] 
 
- 
 ---
 
 ## **Summary** 
 
-Choose one: 
+[Provide a brief summary of the internet-draft being reviewed.]
+
+Then, choose one of: 
 
 - **Ready**: No issues found. This document is ready for publication. 
 
@@ -35,8 +36,7 @@ Choose one:
 
 ## **General Comments Alignment** 
 
-Provide an overview of the draft’s alignment with RFC6480 and [RPKI Doctors CheckList](RPKI-Doctors-Check-List.md).
-
+[Provide an overview of the draft’s alignment with RFC6480 and [RPKI Doctors CheckList](RPKI-Doctors-Check-List.md). Make sure to link to the Checklist so that authors can easily read it themselves.]
 
 ## **Major Issues** 
 
@@ -67,6 +67,7 @@ Optional editorial suggestions (e.g., acronym expansions or grammar fixes).
 
 Thank you for your work on this document. Please address these comments or feel free to contact me for clarification and/or discussion.
 
+## **Any other comments**
 
 Best regards, 
 
